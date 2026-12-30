@@ -143,6 +143,7 @@
         "desc": "Nền tảng 3PL fulfillment xuyên biên giới Việt Nam → Mỹ: nhập kho, pick & pack, nhãn vận chuyển đa hãng, hải quan, đối soát phí và cổng seller.",
         "bullets": [
           "Thiết kế UI/UX và dựng front-end cho seller portal, luồng tạo nhãn vận chuyển và màn hình quản lý kho.",
+          "Làm backend, database, CRM và gắn tracking đơn hàng.",
           "Ưu tiên mobile-first vì nhân viên kho thao tác trên điện thoại giữa lúc đóng hàng.",
           "Thiết kế lại luồng nghiệp vụ kho vận: biến quy trình phức tạp (nhập kho, chia đơn, đóng gói, đối chiếu phí ship theo từng hãng) thành luồng thao tác tối giản.",
           "Tự làm toàn bộ website giới thiệu: định vị sản phẩm, nội dung, technical SEO, GTM/GA4 và luồng thu lead đăng ký seller."
@@ -300,7 +301,7 @@
   "about": {
     "eyebrow": "GIỚI THIỆU",
     "title": "Giới thiệu",
-    "body": "Tôi học kỹ thuật phần mềm rồi chuyển sang marketing. Nghĩa là việc gì tự làm được thì tôi không đưa cho người khác. Phần tôi thích nhất nằm ở chỗ giáp ranh giữa marketing và sản phẩm — như khi làm Shipstar, tôi ngồi cùng những người trực tiếp đóng hàng và biến một quy trình dài dòng thành thứ họ dùng được bằng một tay trên điện thoại. Thứ tôi làm tốt là làm cho tầng kỹ thuật chạy được để tầng marketing có chỗ đứng: technical SEO sửa đúng chỗ đang hỏng thay vì sửa chỗ dễ báo cáo, tracking trả lời được kênh nào chốt đơn, landing page làm cho người mua chứ không làm cho bản brief.",
+    "body": "Tôi tốt nghiệp kỹ thuật phần mềm rồi chuyển sang marketing. Hơn 2 năm, tôi làm website, SEO, tracking và quảng cáo cho một nhà sản xuất nhựa B2B bán sang Mỹ. Ở Shipstar, một nền tảng fulfillment, tôi làm UI/UX, front-end, backend, database, CRM và gắn tracking đơn hàng. Tôi ngồi cùng nhân viên kho để hiểu cách họ làm, rồi ưu tiên thiết kế cho điện thoại. Gần đây, tôi thiết kế landing page, cấu hình GA4, GTM và chạy quảng cáo Meta, Google cho các sản phẩm phần mềm.",
     "portraitAlt": "Ảnh chân dung Nguyễn Thái Vinh"
   },
   "contact": {

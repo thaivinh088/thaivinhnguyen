@@ -143,6 +143,7 @@
         "desc": "A cross-border 3PL fulfilment platform, Vietnam → US: inbound receiving, pick & pack, multi-carrier labels, customs, cost reconciliation and seller portals.",
         "bullets": [
           "Designed the UI/UX and built the front end for the seller portal, shipping-label flow and warehouse screens.",
+          "Built the backend, database, CRM and order tracking.",
           "Mobile-first by necessity: warehouse staff work from a phone while packing boxes.",
           "Redesigned the warehouse operating flows — receiving, order splitting, packing, per-carrier cost reconciliation — into something runnable one-handed.",
           "Delivered the marketing site solo: positioning, copy, technical SEO, GTM/GA4 and the seller sign-up funnel."
@@ -300,7 +301,7 @@
   "about": {
     "eyebrow": "ABOUT",
     "title": "About",
-    "body": "I trained as a software engineer and moved into marketing, which means I don't hand off work I can do myself. The part I like most sits between marketing and product — on Shipstar I sat with the people who actually pack the boxes and turned a long, messy process into something they can run one-handed. What I'm good at is making the technical layer work so the marketing layer can: technical SEO that fixes what is genuinely broken rather than what is easy to report, tracking that answers which channel closed the deal, and landing pages built for the buyer instead of for the brief.",
+    "body": "I graduated in software engineering and moved into marketing. For over two years I handled websites, SEO, tracking and ads for a B2B plastics manufacturer selling to the US. At Shipstar, a fulfillment platform, I worked on UI/UX, front-end, backend, database, CRM and order tracking. I sat with the warehouse staff to understand how they work, then designed for mobile first. Recently I have been designing landing pages, setting up GA4 and GTM, and running Meta and Google Ads for software products.",
     "portraitAlt": "Portrait of Nguyen Thai Vinh"
   },
   "contact": {
