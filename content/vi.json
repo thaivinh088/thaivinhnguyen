@@ -99,10 +99,10 @@
         "meta": "11–12/2026 · Performance marketing",
         "desc": "Nền tảng nghiên cứu cổ phiếu Mỹ và crypto bằng AI, có web và app điện thoại.",
         "bullets": [
-          "Dựng và theo dõi chiến dịch Meta lấy đăng ký tại Canada, Singapore, Mỹ; phối hợp quản lý marketing về chiến lược và ngân sách.",
-          "Viết khung nội dung và dựng bản mẫu cho trang đích quảng cáo đầu tiên, kiểm trên điện thoại rồi cùng Dev xử lý lỗi hiển thị.",
-          "Chuẩn bị GTM, GA4, Meta Pixel để đo đăng ký, dùng thử, thanh toán; đối chiếu số quảng cáo với tài khoản thật.",
-          "Tự làm video và ảnh quảng cáo bằng công cụ AI, đủ khổ cho bảng tin, Reels và Tin."
+          "Thiết kế landing page.",
+          "Chạy quảng cáo Meta và Google ở Canada, Singapore và Mỹ, cùng quản lý marketing chốt chiến lược và ngân sách.",
+          "Tự làm ảnh và video quảng cáo bằng công cụ AI.",
+          "Cài GTM, GA4 và Meta Pixel để theo dõi đăng ký và thanh toán."
         ],
         "alt": "Trang đích quảng cáo toponelogic.com — nghiên cứu cổ phiếu Mỹ bằng AI"
       },
@@ -114,10 +114,9 @@
         "meta": "11–12/2026 · Landing page & Ads",
         "desc": "Cổng API gom hơn 200 model AI vào một tài khoản.",
         "bullets": [
-          "Dựng bản mẫu trang đích qua 9 vòng sửa, đo trên 12 khổ màn hình. Đội Dev làm trang thật theo bản này.",
-          "Tách đo lường trang đích khỏi app trên GA4, hết cảnh một lượt truy cập bị đếm hai lần.",
-          "Rà cụm từ tìm kiếm Google Ads, đề xuất từ khóa và từ khóa loại trừ, đối chiếu với người dùng thật.",
-          "Dựng chiến dịch Meta và một nhóm quảng cáo Google Search."
+          "Thiết kế landing page.",
+          "Chạy quảng cáo Meta và Google ở Singapore, Mỹ và Canada. Kiểm tra từ khóa Google Search mỗi ngày, loại các từ không liên quan.",
+          "Cấu hình GA4 và GTM."
         ],
         "alt": "Bản mẫu trang đích WayJet — một API key cho mọi model AI"
       },
@@ -129,10 +128,9 @@
         "meta": "11–12/2026 · Quảng cáo cài app",
         "desc": "App luyện nói tiếng Anh cho người Việt, có trên App Store và Google Play.",
         "bullets": [
-          "Nghiên cứu quảng cáo của 6 app đối thủ trên Thư viện quảng cáo Meta, từ đó lên phương án quảng cáo cho thị trường Việt Nam.",
-          "Dựng chiến dịch Meta cài app cho Android và iPhone.",
-          "Thiết lập Firebase cho cả hai hệ điều hành, đưa sự kiện trong app vào Google Ads, kiểm SDK Meta cùng Dev.",
-          "Test app trên Android và iPhone, gửi lỗi và đề xuất màn hình chọn gói cho Dev."
+          "Nghiên cứu đối thủ, lên kế hoạch chạy quảng cáo cho thị trường Việt Nam.",
+          "Chạy quảng cáo cài app trên Meta, Google cho Android và iPhone.",
+          "Cài Firebase để đo lượt cài và lượt học. Test app rồi báo lỗi cho Dev."
         ],
         "alt": "Trang chủ waytalkai.com — app luyện nói tiếng Anh cho người Việt"
       },

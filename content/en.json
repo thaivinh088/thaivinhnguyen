@@ -99,10 +99,10 @@
         "meta": "11–12/2026 · Performance marketing",
         "desc": "An AI research platform for US stocks and crypto, on web and mobile.",
         "bullets": [
-          "Built and monitored Meta sign-up campaigns in Canada, Singapore and the US, working with the marketing manager on strategy and budget.",
-          "Wrote the content outline and prototypes for the first ad landing page, then tested it on phones and worked through the display bugs with the developers.",
-          "Prepared GTM, GA4 and Meta Pixel to track sign-ups, trials and payments, and checked ad numbers against real accounts.",
-          "Made ad videos and images with AI tools, sized for feed, Reels and Stories."
+          "Designed the landing page.",
+          "Ran Meta and Google Ads in Canada, Singapore and the US. Set strategy and budget with the marketing manager.",
+          "Made the ad images and videos with AI tools.",
+          "Set up GTM, GA4 and Meta Pixel to track sign-ups and payments."
         ],
         "alt": "toponelogic.com ad landing page — AI research for US stocks"
       },
@@ -114,10 +114,9 @@
         "meta": "11–12/2026 · Landing page & Ads",
         "desc": "One API that puts 200+ AI models behind a single account.",
         "bullets": [
-          "Built the landing page prototype through 9 revisions, checked on 12 screen sizes. The developers built the live page from it.",
-          "Split landing page and app tracking in GA4, so visits are no longer counted twice.",
-          "Reviewed Google Ads search terms, proposed keywords and negative keywords, and checked them against real users.",
-          "Built Meta campaigns and a Google Search ad group."
+          "Designed the landing page.",
+          "Ran Meta and Google Ads in Singapore, the US and Canada. Checked Google Search terms every day and removed irrelevant ones.",
+          "Configured GA4 and GTM."
         ],
         "alt": "WayJet landing page prototype — one API key for every AI model"
       },
@@ -129,10 +128,9 @@
         "meta": "11–12/2026 · App install",
         "desc": "An English speaking app for Vietnamese learners, on the App Store and Google Play.",
         "bullets": [
-          "Researched ads from 6 competing apps in the Meta Ad Library and turned it into an ad plan for Vietnam.",
-          "Built Meta app install campaigns for Android and iPhone.",
-          "Set up Firebase on both platforms, sent in-app events to Google Ads and checked the Meta SDK with the developers.",
-          "Tested the app on Android and iPhone, then sent bugs and paywall suggestions to the developers."
+          "Researched competitors and planned the ad campaigns for the Vietnam market.",
+          "Ran app install ads on Meta and Google for Android and iPhone.",
+          "Set up Firebase to track installs and lessons. Tested the app and reported bugs to the developers."
         ],
         "alt": "waytalkai.com homepage — English speaking app for Vietnamese learners"
       },
