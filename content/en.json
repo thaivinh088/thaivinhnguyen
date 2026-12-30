@@ -229,6 +229,14 @@
         ]
       },
       {
+        "label": "E-commerce operations",
+        "items": [
+          "Shopify (meskigo.com)",
+          "Amazon",
+          "Temu"
+        ]
+      },
+      {
         "label": "Business Systems",
         "items": [
           "Zoho",
@@ -301,7 +309,7 @@
   "about": {
     "eyebrow": "ABOUT",
     "title": "About",
-    "body": "I graduated in software engineering and moved into marketing. For over two years I handled websites, SEO, tracking and ads for a B2B plastics manufacturer selling to the US. At Shipstar, a fulfillment platform, I worked on UI/UX, front-end, backend, database, CRM and order tracking. I sat with the warehouse staff to understand how they work, then designed for mobile first. Recently I have been designing landing pages, setting up GA4 and GTM, and running Meta and Google Ads for software products.",
+    "body": "I graduated in software engineering and moved into marketing. For over two years I handled websites, SEO, tracking and ads for a B2B plastics manufacturer selling to the US, and operated the Shopify store meskigo.com. At Shipstar, a fulfillment platform, I worked on UI/UX, front-end, backend, database, CRM and order tracking. I sat with the warehouse staff to understand how they work, then designed for mobile first. Recently I have been designing landing pages, setting up GA4 and GTM, and running Meta and Google Ads for software products.",
     "portraitAlt": "Portrait of Nguyen Thai Vinh"
   },
   "contact": {

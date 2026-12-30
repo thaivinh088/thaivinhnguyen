@@ -229,6 +229,14 @@
         ]
       },
       {
+        "label": "Vận hành sàn TMĐT",
+        "items": [
+          "Shopify (meskigo.com)",
+          "Amazon",
+          "Temu"
+        ]
+      },
+      {
         "label": "Hệ thống vận hành",
         "items": [
           "Zoho",
@@ -301,7 +309,7 @@
   "about": {
     "eyebrow": "GIỚI THIỆU",
     "title": "Giới thiệu",
-    "body": "Tôi tốt nghiệp kỹ thuật phần mềm rồi chuyển sang marketing. Hơn 2 năm, tôi làm website, SEO, tracking và quảng cáo cho một nhà sản xuất nhựa B2B bán sang Mỹ. Ở Shipstar, một nền tảng fulfillment, tôi làm UI/UX, front-end, backend, database, CRM và gắn tracking đơn hàng. Tôi ngồi cùng nhân viên kho để hiểu cách họ làm, rồi ưu tiên thiết kế cho điện thoại. Gần đây, tôi thiết kế landing page, cấu hình GA4, GTM và chạy quảng cáo Meta, Google cho các sản phẩm phần mềm.",
+    "body": "Tôi tốt nghiệp kỹ thuật phần mềm rồi chuyển sang marketing. Hơn 2 năm, tôi làm website, SEO, tracking và quảng cáo cho một nhà sản xuất nhựa B2B bán sang Mỹ, và vận hành website Shopify meskigo.com. Ở Shipstar, một nền tảng fulfillment, tôi làm UI/UX, front-end, backend, database, CRM và gắn tracking đơn hàng. Tôi ngồi cùng nhân viên kho để hiểu cách họ làm, rồi ưu tiên thiết kế cho điện thoại. Gần đây, tôi thiết kế landing page, cấu hình GA4, GTM và chạy quảng cáo Meta, Google cho các sản phẩm phần mềm.",
     "portraitAlt": "Ảnh chân dung Nguyễn Thái Vinh"
   },
   "contact": {
