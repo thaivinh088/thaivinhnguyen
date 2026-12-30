@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nguyen Thai Vinh — Digital Marketing Executive",
-    "description": "A marketer who builds the websites, wires up the tracking, then runs the campaigns. Currently running 8 websites and 11 social channels at TP Plastic."
+    "description": "A marketer who builds the websites, wires up the tracking, then runs the campaigns. Websites, SEO, Meta and Google Ads, GA4 and Tag Manager."
   },
   "nav": {
     "how": "How I work",
@@ -15,7 +15,7 @@
     "name": "NGUYEN THAI VINH",
     "role": "Digital Marketing Executive · Web & Growth",
     "statement": "I build the website, wire up the tracking, then run the campaigns that fill it.",
-    "sub": "A software engineer who moved into marketing. 2+ years owning the complete digital funnel for a B2B plastics manufacturer opening the US market — no agency, no dev team.",
+    "sub": "A software engineer who moved into marketing. 2+ years owning the complete digital funnel for a B2B plastics manufacturer opening the US market, then performance marketing projects for three software products.",
     "ctaPrimary": "See the work",
     "ctaSecondary": "Download CV (PDF)",
     "stats": [
@@ -62,6 +62,8 @@
         "tools": [
           "Google Tag Manager",
           "GA4",
+          "Meta Pixel",
+          "Firebase",
           "Looker Studio",
           "Search Console",
           "Zoho",
@@ -76,7 +78,7 @@
         "desc": "Run the ads and content that drive traffic into the pages I built and instrumented.",
         "tools": [
           "Meta Ads",
-          "Google Ads (Search, Display)",
+          "Google Ads (Search, Display, App)",
           "A/B testing",
           "CTR / CPC / CPA / ROAS"
         ],
@@ -90,11 +92,56 @@
     "viewSite": "View site",
     "projects": [
       {
+        "slug": "toponelogic",
+        "domain": "toponelogic.com",
+        "url": "https://toponelogic.com/start",
+        "image": "assets/img/work-toponelogic.webp",
+        "meta": "11–12/2026 · Performance marketing",
+        "desc": "An AI research platform for US stocks and crypto, on web and mobile.",
+        "bullets": [
+          "Built and monitored Meta sign-up campaigns in Canada, Singapore and the US, working with the marketing manager on strategy and budget.",
+          "Wrote the content outline and prototypes for the first ad landing page, then tested it on phones and worked through the display bugs with the developers.",
+          "Prepared GTM, GA4 and Meta Pixel to track sign-ups, trials and payments, and checked ad numbers against real accounts.",
+          "Made ad videos and images with AI tools, sized for feed, Reels and Stories."
+        ],
+        "alt": "toponelogic.com ad landing page — AI research for US stocks"
+      },
+      {
+        "slug": "wayjet",
+        "domain": "start.wayjet.ai",
+        "url": "https://start.wayjet.ai",
+        "image": "assets/img/work-wayjet.webp",
+        "meta": "11–12/2026 · Landing page & Ads",
+        "desc": "One API that puts 200+ AI models behind a single account.",
+        "bullets": [
+          "Built the landing page prototype through 9 revisions, checked on 12 screen sizes. The developers built the live page from it.",
+          "Split landing page and app tracking in GA4, so visits are no longer counted twice.",
+          "Reviewed Google Ads search terms, proposed keywords and negative keywords, and checked them against real users.",
+          "Built Meta campaigns and a Google Search ad group."
+        ],
+        "alt": "WayJet landing page prototype — one API key for every AI model"
+      },
+      {
+        "slug": "waytalk",
+        "domain": "waytalkai.com",
+        "url": "https://waytalkai.com",
+        "image": "assets/img/work-waytalk.webp",
+        "meta": "11–12/2026 · App install",
+        "desc": "An English speaking app for Vietnamese learners, on the App Store and Google Play.",
+        "bullets": [
+          "Researched ads from 6 competing apps in the Meta Ad Library and turned it into an ad plan for Vietnam.",
+          "Built Meta app install campaigns for Android and iPhone.",
+          "Set up Firebase on both platforms, sent in-app events to Google Ads and checked the Meta SDK with the developers.",
+          "Tested the app on Android and iPhone, then sent bugs and paywall suggestions to the developers."
+        ],
+        "alt": "waytalkai.com homepage — English speaking app for Vietnamese learners"
+      },
+      {
         "slug": "shipstar",
         "domain": "shipstar.vn",
         "url": "https://shipstar.vn",
         "image": "assets/img/work-shipstar.webp",
-        "meta": "06–08/2026 · Team of 3 · Product & Web",
+        "meta": "06–09/2026 · Team of 3 · Product & Web",
         "desc": "A cross-border 3PL fulfilment platform, Vietnam → US: inbound receiving, pick & pack, multi-carrier labels, customs, cost reconciliation and seller portals.",
         "bullets": [
           "Designed the UI/UX and built the front end for the seller portal, shipping-label flow and warehouse screens.",
@@ -159,9 +206,11 @@
         "label": "Paid Media & Analytics",
         "items": [
           "Meta Ads",
-          "Google Ads (Search, Display)",
+          "Google Ads (Search, Display, App)",
           "GA4",
           "Google Tag Manager",
+          "Meta Pixel",
+          "Firebase",
           "Looker Studio",
           "Search Console",
           "CTR / CPC / CPA / ROAS",
@@ -208,14 +257,14 @@
     "title": "Experience",
     "roles": [
       {
-        "period": "03/2024 – Present",
+        "period": "03/2024 – 10/2026",
         "title": "Digital Marketing Executive",
         "company": "TP Plastic",
         "type": "Full-time",
         "nested": false
       },
       {
-        "period": "06–08/2026",
+        "period": "06–09/2026",
         "title": "Product & Web (Shipstar)",
         "company": "TP Plastic",
         "type": "Internal project, concurrent",

@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-src-en="/content/en.json?v=c1a6cd07" data-src-vi="/content/vi.json?v=3682f282" data-i18n-src="/scripts/i18n.js?v=ed21155c">
+<html lang="en" data-src-en="/content/en.json?v=c3bbf235" data-src-vi="/content/vi.json?v=67a79e81" data-i18n-src="/scripts/i18n.js?v=ed21155c">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nguyen Thai Vinh — Digital Marketing Executive</title>
-    <meta name="description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Currently running 8 websites and 11 social channels at TP Plastic.">
+    <meta name="description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Websites, SEO, Meta and Google Ads, GA4 and Tag Manager.">
     <meta name="author" content="Nguyen Thai Vinh">
     <meta name="theme-color" content="#0B1720">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -18,7 +18,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Nguyen Thai Vinh">
     <meta property="og:title" content="Nguyen Thai Vinh — Digital Marketing Executive">
-    <meta property="og:description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Currently running 8 websites and 11 social channels at TP Plastic.">
+    <meta property="og:description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Websites, SEO, Meta and Google Ads, GA4 and Tag Manager.">
     <meta property="og:url" content="https://thaivinhnguyen.vercel.app/">
     <meta property="og:image" content="https://thaivinhnguyen.vercel.app/assets/img/og-image.jpg">
     <meta property="og:image:secure_url" content="https://thaivinhnguyen.vercel.app/assets/img/og-image.jpg">
@@ -30,7 +30,7 @@
     <meta property="og:locale:alternate" content="vi_VN">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Nguyen Thai Vinh — Digital Marketing Executive">
-    <meta name="twitter:description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Currently running 8 websites and 11 social channels at TP Plastic.">
+    <meta name="twitter:description" content="A marketer who builds the websites, wires up the tracking, then runs the campaigns. Websites, SEO, Meta and Google Ads, GA4 and Tag Manager.">
     <meta name="twitter:image" content="https://thaivinhnguyen.vercel.app/assets/img/og-image.jpg">
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -658,6 +658,20 @@ main { display: block; }
 
 @media (min-width: 860px) { .work-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
 
+/* Thẻ đầu nằm ngang cả hàng để 7 dự án không lẻ ô cuối */
+@media (min-width: 860px) {
+  .work-card.work-card--wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 28px;
+    align-items: start;
+  }
+  .work-card--wide .browser { grid-row: 1 / span 3; }
+  .work-card--wide .work-head { padding-top: 6px; }
+}
+
 .work-card {
   display: flex;
   flex-direction: column;
@@ -967,7 +981,7 @@ main { display: block; }
 }
     </style>
 
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nguyễn Thái Vinh","alternateName":"Nguyen Thai Vinh","jobTitle":"Digital Marketing Executive","email":"mailto:thaivinhnguyen088@gmail.com","telephone":"+84967761109","url":"https://thaivinhnguyen.vercel.app/","image":"https://thaivinhnguyen.vercel.app/assets/img/portrait.jpg","sameAs":["https://www.linkedin.com/in/thaivinhnguyen/"],"address":{"@type":"PostalAddress","addressLocality":"Ho Chi Minh City","addressCountry":"VN"},"knowsAbout":["Digital marketing","Meta Ads","Google Ads","Google Analytics 4","Google Tag Manager","Technical SEO","WordPress","Looker Studio","Conversion tracking"],"knowsLanguage":["vi","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Ho Chi Minh City University of Foreign Languages – Information Technology (HUFLIT)"},"worksFor":{"@type":"Organization","name":"TP Plastic"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Nguyễn Thái Vinh","alternateName":"Nguyen Thai Vinh","jobTitle":"Digital Marketing Executive","email":"mailto:thaivinhnguyen088@gmail.com","telephone":"+84967761109","url":"https://thaivinhnguyen.vercel.app/","image":"https://thaivinhnguyen.vercel.app/assets/img/portrait.jpg","sameAs":["https://www.linkedin.com/in/thaivinhnguyen/"],"address":{"@type":"PostalAddress","addressLocality":"Ho Chi Minh City","addressCountry":"VN"},"knowsAbout":["Digital marketing","Meta Ads","Google Ads","Google Analytics 4","Google Tag Manager","Technical SEO","WordPress","Looker Studio","Conversion tracking"],"knowsLanguage":["vi","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Ho Chi Minh City University of Foreign Languages – Information Technology (HUFLIT)"}}</script>
 
     <!-- TODO: chưa có GTM container ID. Điền GTM_ID trong site.config.mjs
          rồi chạy lại `npm run build` — snippet GTM sẽ được nhúng vào đây.
@@ -1033,7 +1047,7 @@ main { display: block; }
           <p class="hero-role rise" data-i18n="hero.role">Digital Marketing Executive · Web &amp; Growth</p>
           <h1 class="hero-name rise rise-1" data-i18n="hero.name">NGUYEN THAI VINH</h1>
           <p class="hero-statement rise rise-2" data-i18n="hero.statement">I build the website, wire up the tracking, then run the campaigns that fill it.</p>
-          <p class="hero-sub rise rise-2" data-i18n="hero.sub">A software engineer who moved into marketing. 2+ years owning the complete digital funnel for a B2B plastics manufacturer opening the US market — no agency, no dev team.</p>
+          <p class="hero-sub rise rise-2" data-i18n="hero.sub">A software engineer who moved into marketing. 2+ years owning the complete digital funnel for a B2B plastics manufacturer opening the US market, then performance marketing projects for three software products.</p>
           <div class="hero-cta rise rise-3">
             <a class="btn btn--primary" href="#work" data-i18n="hero.ctaPrimary">See the work</a>
             <a class="btn btn--ghost" href="assets/cv/CV-NguyenThaiVinh-EN.pdf" download data-track-cv
@@ -1093,11 +1107,13 @@ main { display: block; }
               <ul class="tool-list">
                 <li data-i18n="layers.items[1].tools[0]">Google Tag Manager</li>
                 <li data-i18n="layers.items[1].tools[1]">GA4</li>
-                <li data-i18n="layers.items[1].tools[2]">Looker Studio</li>
-                <li data-i18n="layers.items[1].tools[3]">Search Console</li>
-                <li data-i18n="layers.items[1].tools[4]">Zoho</li>
-                <li data-i18n="layers.items[1].tools[5]">Odoo</li>
-                <li data-i18n="layers.items[1].tools[6]">MISA</li>
+                <li data-i18n="layers.items[1].tools[2]">Meta Pixel</li>
+                <li data-i18n="layers.items[1].tools[3]">Firebase</li>
+                <li data-i18n="layers.items[1].tools[4]">Looker Studio</li>
+                <li data-i18n="layers.items[1].tools[5]">Search Console</li>
+                <li data-i18n="layers.items[1].tools[6]">Zoho</li>
+                <li data-i18n="layers.items[1].tools[7]">Odoo</li>
+                <li data-i18n="layers.items[1].tools[8]">MISA</li>
               </ul>
               <p class="layer-proof">
                 <span class="layer-proof-label" data-i18n="ui.proof">Proof</span>
@@ -1112,7 +1128,7 @@ main { display: block; }
               <p class="layer-desc" data-i18n="layers.items[2].desc">Run the ads and content that drive traffic into the pages I built and instrumented.</p>
               <ul class="tool-list">
                 <li data-i18n="layers.items[2].tools[0]">Meta Ads</li>
-                <li data-i18n="layers.items[2].tools[1]">Google Ads (Search, Display)</li>
+                <li data-i18n="layers.items[2].tools[1]">Google Ads (Search, Display, App)</li>
                 <li data-i18n="layers.items[2].tools[2]">A/B testing</li>
                 <li data-i18n="layers.items[2].tools[3]">CTR / CPC / CPA / ROAS</li>
               </ul>
@@ -1130,6 +1146,81 @@ main { display: block; }
           <p class="eyebrow" data-i18n="work.eyebrow">SELECTED WORK</p>
           <h2 class="section-title" id="work-title" data-i18n="work.title">Selected work</h2>
           <ul class="work-grid">
+            <li class="work-card work-card--wide">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <span class="browser-url">toponelogic.com</span>
+                </div>
+                <img class="browser-shot" src="/assets/img/work-toponelogic.webp?v=9731ca27" width="1440" height="900"
+                     srcset="/assets/img/work-toponelogic-720.webp?v=c30b3cc2 720w, /assets/img/work-toponelogic.webp?v=9731ca27 1440w"
+                     sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
+                     alt="toponelogic.com ad landing page — AI research for US stocks" data-i18n-attr="alt:work.projects[0].alt"
+                     decoding="async">
+              </div>
+              <div class="work-head">
+                <h3><a class="work-link" href="https://toponelogic.com/start" target="_blank" rel="noopener"
+                   data-track-work="toponelogic.com">toponelogic.com<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
+                <p class="work-meta" data-i18n="work.projects[0].meta">11–12/2026 · Performance marketing</p>
+              </div>
+              <p class="work-desc" data-i18n="work.projects[0].desc">An AI research platform for US stocks and crypto, on web and mobile.</p>
+              <ul class="work-bullets">
+                <li data-i18n="work.projects[0].bullets[0]">Built and monitored Meta sign-up campaigns in Canada, Singapore and the US, working with the marketing manager on strategy and budget.</li>
+                <li data-i18n="work.projects[0].bullets[1]">Wrote the content outline and prototypes for the first ad landing page, then tested it on phones and worked through the display bugs with the developers.</li>
+                <li data-i18n="work.projects[0].bullets[2]">Prepared GTM, GA4 and Meta Pixel to track sign-ups, trials and payments, and checked ad numbers against real accounts.</li>
+                <li data-i18n="work.projects[0].bullets[3]">Made ad videos and images with AI tools, sized for feed, Reels and Stories.</li>
+              </ul>
+            </li>
+            <li class="work-card">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <span class="browser-url">start.wayjet.ai</span>
+                </div>
+                <img class="browser-shot" src="/assets/img/work-wayjet.webp?v=0f6c95ff" width="1440" height="900"
+                     srcset="/assets/img/work-wayjet-720.webp?v=98d979b3 720w, /assets/img/work-wayjet.webp?v=0f6c95ff 1440w"
+                     sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
+                     alt="WayJet landing page prototype — one API key for every AI model" data-i18n-attr="alt:work.projects[1].alt"
+                     loading="lazy" decoding="async">
+              </div>
+              <div class="work-head">
+                <h3><a class="work-link" href="https://start.wayjet.ai" target="_blank" rel="noopener"
+                   data-track-work="start.wayjet.ai">start.wayjet.ai<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
+                <p class="work-meta" data-i18n="work.projects[1].meta">11–12/2026 · Landing page &amp; Ads</p>
+              </div>
+              <p class="work-desc" data-i18n="work.projects[1].desc">One API that puts 200+ AI models behind a single account.</p>
+              <ul class="work-bullets">
+                <li data-i18n="work.projects[1].bullets[0]">Built the landing page prototype through 9 revisions, checked on 12 screen sizes. The developers built the live page from it.</li>
+                <li data-i18n="work.projects[1].bullets[1]">Split landing page and app tracking in GA4, so visits are no longer counted twice.</li>
+                <li data-i18n="work.projects[1].bullets[2]">Reviewed Google Ads search terms, proposed keywords and negative keywords, and checked them against real users.</li>
+                <li data-i18n="work.projects[1].bullets[3]">Built Meta campaigns and a Google Search ad group.</li>
+              </ul>
+            </li>
+            <li class="work-card">
+              <div class="browser">
+                <div class="browser-bar" aria-hidden="true">
+                  <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
+                  <span class="browser-url">waytalkai.com</span>
+                </div>
+                <img class="browser-shot" src="/assets/img/work-waytalk.webp?v=c7de3e59" width="1440" height="900"
+                     srcset="/assets/img/work-waytalk-720.webp?v=3b020d30 720w, /assets/img/work-waytalk.webp?v=c7de3e59 1440w"
+                     sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
+                     alt="waytalkai.com homepage — English speaking app for Vietnamese learners" data-i18n-attr="alt:work.projects[2].alt"
+                     loading="lazy" decoding="async">
+              </div>
+              <div class="work-head">
+                <h3><a class="work-link" href="https://waytalkai.com" target="_blank" rel="noopener"
+                   data-track-work="waytalkai.com">waytalkai.com<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
+                <p class="work-meta" data-i18n="work.projects[2].meta">11–12/2026 · App install</p>
+              </div>
+              <p class="work-desc" data-i18n="work.projects[2].desc">An English speaking app for Vietnamese learners, on the App Store and Google Play.</p>
+              <ul class="work-bullets">
+                <li data-i18n="work.projects[2].bullets[0]">Researched ads from 6 competing apps in the Meta Ad Library and turned it into an ad plan for Vietnam.</li>
+                <li data-i18n="work.projects[2].bullets[1]">Built Meta app install campaigns for Android and iPhone.</li>
+                <li data-i18n="work.projects[2].bullets[2]">Set up Firebase on both platforms, sent in-app events to Google Ads and checked the Meta SDK with the developers.</li>
+                <li data-i18n="work.projects[2].bullets[3]">Tested the app on Android and iPhone, then sent bugs and paywall suggestions to the developers.</li>
+              </ul>
+            </li>
             <li class="work-card">
               <div class="browser">
                 <div class="browser-bar" aria-hidden="true">
@@ -1139,20 +1230,20 @@ main { display: block; }
                 <img class="browser-shot" src="/assets/img/work-shipstar.webp?v=d9e861e1" width="1440" height="900"
                      srcset="/assets/img/work-shipstar-720.webp?v=21fe065f 720w, /assets/img/work-shipstar.webp?v=d9e861e1 1440w"
                      sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
-                     alt="shipstar.vn homepage — cross-border 3PL fulfilment platform" data-i18n-attr="alt:work.projects[0].alt"
-                     decoding="async">
+                     alt="shipstar.vn homepage — cross-border 3PL fulfilment platform" data-i18n-attr="alt:work.projects[3].alt"
+                     loading="lazy" decoding="async">
               </div>
               <div class="work-head">
                 <h3><a class="work-link" href="https://shipstar.vn" target="_blank" rel="noopener"
                    data-track-work="shipstar.vn">shipstar.vn<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
-                <p class="work-meta" data-i18n="work.projects[0].meta">06–08/2026 · Team of 3 · Product &amp; Web</p>
+                <p class="work-meta" data-i18n="work.projects[3].meta">06–09/2026 · Team of 3 · Product &amp; Web</p>
               </div>
-              <p class="work-desc" data-i18n="work.projects[0].desc">A cross-border 3PL fulfilment platform, Vietnam → US: inbound receiving, pick &amp; pack, multi-carrier labels, customs, cost reconciliation and seller portals.</p>
+              <p class="work-desc" data-i18n="work.projects[3].desc">A cross-border 3PL fulfilment platform, Vietnam → US: inbound receiving, pick &amp; pack, multi-carrier labels, customs, cost reconciliation and seller portals.</p>
               <ul class="work-bullets">
-                <li data-i18n="work.projects[0].bullets[0]">Designed the UI/UX and built the front end for the seller portal, shipping-label flow and warehouse screens.</li>
-                <li data-i18n="work.projects[0].bullets[1]">Mobile-first by necessity: warehouse staff work from a phone while packing boxes.</li>
-                <li data-i18n="work.projects[0].bullets[2]">Redesigned the warehouse operating flows — receiving, order splitting, packing, per-carrier cost reconciliation — into something runnable one-handed.</li>
-                <li data-i18n="work.projects[0].bullets[3]">Delivered the marketing site solo: positioning, copy, technical SEO, GTM/GA4 and the seller sign-up funnel.</li>
+                <li data-i18n="work.projects[3].bullets[0]">Designed the UI/UX and built the front end for the seller portal, shipping-label flow and warehouse screens.</li>
+                <li data-i18n="work.projects[3].bullets[1]">Mobile-first by necessity: warehouse staff work from a phone while packing boxes.</li>
+                <li data-i18n="work.projects[3].bullets[2]">Redesigned the warehouse operating flows — receiving, order splitting, packing, per-carrier cost reconciliation — into something runnable one-handed.</li>
+                <li data-i18n="work.projects[3].bullets[3]">Delivered the marketing site solo: positioning, copy, technical SEO, GTM/GA4 and the seller sign-up funnel.</li>
               </ul>
             </li>
             <li class="work-card">
@@ -1164,20 +1255,20 @@ main { display: block; }
                 <img class="browser-shot" src="/assets/img/work-tpplasticusa.webp?v=8c2f5061" width="1440" height="900"
                      srcset="/assets/img/work-tpplasticusa-720.webp?v=01336ac6 720w, /assets/img/work-tpplasticusa.webp?v=8c2f5061 1440w"
                      sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
-                     alt="tpplasticusa.com homepage — B2B plastic packaging manufacturer site" data-i18n-attr="alt:work.projects[1].alt"
+                     alt="tpplasticusa.com homepage — B2B plastic packaging manufacturer site" data-i18n-attr="alt:work.projects[4].alt"
                      loading="lazy" decoding="async">
               </div>
               <div class="work-head">
                 <h3><a class="work-link" href="https://tpplasticusa.com" target="_blank" rel="noopener"
                    data-track-work="tpplasticusa.com">tpplasticusa.com<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
-                <p class="work-meta" data-i18n="work.projects[1].meta">3 months · Team of 1 · Whole project</p>
+                <p class="work-meta" data-i18n="work.projects[4].meta">3 months · Team of 1 · Whole project</p>
               </div>
-              <p class="work-desc" data-i18n="work.projects[1].desc">A B2B corporate site built to open the US export market from a standing start.</p>
+              <p class="work-desc" data-i18n="work.projects[4].desc">A B2B corporate site built to open the US export market from a standing start.</p>
               <ul class="work-bullets">
-                <li data-i18n="work.projects[1].bullets[0]">Technical SEO for international search: site architecture, metadata, internal linking.</li>
-                <li data-i18n="work.projects[1].bullets[1]">A 24/7 chatbot that captures after-hours inquiries previously lost to the Vietnam–US timezone gap.</li>
-                <li data-i18n="work.projects[1].bullets[2]">Full GTM/GA4 tracking, tying every inquiry back to the channel that produced it.</li>
-                <li data-i18n="work.projects[1].bullets[3]">Conversion-focused landing pages and simplified inquiry forms for B2B buyers.</li>
+                <li data-i18n="work.projects[4].bullets[0]">Technical SEO for international search: site architecture, metadata, internal linking.</li>
+                <li data-i18n="work.projects[4].bullets[1]">A 24/7 chatbot that captures after-hours inquiries previously lost to the Vietnam–US timezone gap.</li>
+                <li data-i18n="work.projects[4].bullets[2]">Full GTM/GA4 tracking, tying every inquiry back to the channel that produced it.</li>
+                <li data-i18n="work.projects[4].bullets[3]">Conversion-focused landing pages and simplified inquiry forms for B2B buyers.</li>
               </ul>
             </li>
             <li class="work-card">
@@ -1189,20 +1280,20 @@ main { display: block; }
                 <img class="browser-shot" src="/assets/img/work-obbgel.webp?v=32ce1d6a" width="1440" height="900"
                      srcset="/assets/img/work-obbgel-720.webp?v=38ca3b25 720w, /assets/img/work-obbgel.webp?v=32ce1d6a 1440w"
                      sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
-                     alt="obbgel.com homepage — premium product website" data-i18n-attr="alt:work.projects[2].alt"
+                     alt="obbgel.com homepage — premium product website" data-i18n-attr="alt:work.projects[5].alt"
                      loading="lazy" decoding="async">
               </div>
               <div class="work-head">
                 <h3><a class="work-link" href="https://obbgel.com" target="_blank" rel="noopener"
                    data-track-work="obbgel.com">obbgel.com<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
-                <p class="work-meta" data-i18n="work.projects[2].meta">1 month · Team of 1 · Design &amp; Build</p>
+                <p class="work-meta" data-i18n="work.projects[5].meta">1 month · Team of 1 · Design &amp; Build</p>
               </div>
-              <p class="work-desc" data-i18n="work.projects[2].desc">A premium product site where the design had to carry the price point.</p>
+              <p class="work-desc" data-i18n="work.projects[5].desc">A premium product site where the design had to carry the price point.</p>
               <ul class="work-bullets">
-                <li data-i18n="work.projects[2].bullets[0]">Designed the full visual system in Photoshop: layout, banners, product imagery.</li>
-                <li data-i18n="work.projects[2].bullets[1]">Pixel-accurate responsive build holding its composition from 320px to widescreen.</li>
-                <li data-i18n="work.projects[2].bullets[2]">Navigation structured toward product and contact pages, cutting branches that split attention.</li>
-                <li data-i18n="work.projects[2].bullets[3]">Every asset produced in-house, with zero external design spend.</li>
+                <li data-i18n="work.projects[5].bullets[0]">Designed the full visual system in Photoshop: layout, banners, product imagery.</li>
+                <li data-i18n="work.projects[5].bullets[1]">Pixel-accurate responsive build holding its composition from 320px to widescreen.</li>
+                <li data-i18n="work.projects[5].bullets[2]">Navigation structured toward product and contact pages, cutting branches that split attention.</li>
+                <li data-i18n="work.projects[5].bullets[3]">Every asset produced in-house, with zero external design spend.</li>
               </ul>
             </li>
             <li class="work-card">
@@ -1214,20 +1305,20 @@ main { display: block; }
                 <img class="browser-shot" src="/assets/img/work-oceantrading.webp?v=f8ceba74" width="1440" height="900"
                      srcset="/assets/img/work-oceantrading-720.webp?v=cfb3280a 720w, /assets/img/work-oceantrading.webp?v=f8ceba74 1440w"
                      sizes="(min-width: 860px) 534px, calc(100vw - 66px)"
-                     alt="oceantradingexpress.com landing page — international trading service" data-i18n-attr="alt:work.projects[3].alt"
+                     alt="oceantradingexpress.com landing page — international trading service" data-i18n-attr="alt:work.projects[6].alt"
                      loading="lazy" decoding="async">
               </div>
               <div class="work-head">
                 <h3><a class="work-link" href="https://oceantradingexpress.com" target="_blank" rel="noopener"
                    data-track-work="oceantradingexpress.com">oceantradingexpress.com<svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M5.2 10.8 10.8 5.2M10.8 5.2H6.4M10.8 5.2v4.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></h3>
-                <p class="work-meta" data-i18n="work.projects[3].meta">1 month · Team of 1 · Landing page</p>
+                <p class="work-meta" data-i18n="work.projects[6].meta">1 month · Team of 1 · Landing page</p>
               </div>
-              <p class="work-desc" data-i18n="work.projects[3].desc">A conversion landing page for an international trading service.</p>
+              <p class="work-desc" data-i18n="work.projects[6].desc">A conversion landing page for an international trading service.</p>
               <ul class="work-bullets">
-                <li data-i18n="work.projects[3].bullets[0]">Turned a complex service list into an icon-led information architecture scannable in under a minute.</li>
-                <li data-i18n="work.projects[3].bullets[1]">Optimised CTA placement and hierarchy so contact is possible from the first screen.</li>
-                <li data-i18n="work.projects[3].bullets[2]">Integrated Zalo, email and phone to shorten response time.</li>
-                <li data-i18n="work.projects[3].bullets[3]">A credibility-first aesthetic calibrated for international trading partners.</li>
+                <li data-i18n="work.projects[6].bullets[0]">Turned a complex service list into an icon-led information architecture scannable in under a minute.</li>
+                <li data-i18n="work.projects[6].bullets[1]">Optimised CTA placement and hierarchy so contact is possible from the first screen.</li>
+                <li data-i18n="work.projects[6].bullets[2]">Integrated Zalo, email and phone to shorten response time.</li>
+                <li data-i18n="work.projects[6].bullets[3]">A credibility-first aesthetic calibrated for international trading partners.</li>
               </ul>
             </li>
           </ul>
@@ -1243,13 +1334,15 @@ main { display: block; }
               <h3 class="skill-label" data-i18n="skills.groups[0].label">Paid Media &amp; Analytics</h3>
               <ul class="skill-items">
                 <li data-i18n="skills.groups[0].items[0]">Meta Ads</li>
-                <li data-i18n="skills.groups[0].items[1]">Google Ads (Search, Display)</li>
+                <li data-i18n="skills.groups[0].items[1]">Google Ads (Search, Display, App)</li>
                 <li data-i18n="skills.groups[0].items[2]">GA4</li>
                 <li data-i18n="skills.groups[0].items[3]">Google Tag Manager</li>
-                <li data-i18n="skills.groups[0].items[4]">Looker Studio</li>
-                <li data-i18n="skills.groups[0].items[5]">Search Console</li>
-                <li data-i18n="skills.groups[0].items[6]">CTR / CPC / CPA / ROAS</li>
-                <li data-i18n="skills.groups[0].items[7]">A/B testing</li>
+                <li data-i18n="skills.groups[0].items[4]">Meta Pixel</li>
+                <li data-i18n="skills.groups[0].items[5]">Firebase</li>
+                <li data-i18n="skills.groups[0].items[6]">Looker Studio</li>
+                <li data-i18n="skills.groups[0].items[7]">Search Console</li>
+                <li data-i18n="skills.groups[0].items[8]">CTR / CPC / CPA / ROAS</li>
+                <li data-i18n="skills.groups[0].items[9]">A/B testing</li>
               </ul>
             </div>
             <div class="skill-group">
@@ -1295,7 +1388,7 @@ main { display: block; }
           <h2 class="section-title" id="experience-title" data-i18n="experience.title">Experience</h2>
           <ol class="exp-list">
             <li class="exp-item">
-              <p class="exp-period" data-i18n="experience.roles[0].period">03/2024 – Present</p>
+              <p class="exp-period" data-i18n="experience.roles[0].period">03/2024 – 10/2026</p>
               <h3 class="exp-title" data-i18n="experience.roles[0].title">Digital Marketing Executive</h3>
               <p class="exp-company">
                 <span data-i18n="experience.roles[0].company">TP Plastic</span>
@@ -1303,7 +1396,7 @@ main { display: block; }
               </p>
             </li>
             <li class="exp-item exp-item--nested">
-              <p class="exp-period" data-i18n="experience.roles[1].period">06–08/2026</p>
+              <p class="exp-period" data-i18n="experience.roles[1].period">06–09/2026</p>
               <h3 class="exp-title" data-i18n="experience.roles[1].title">Product &amp; Web (Shipstar)</h3>
               <p class="exp-company">
                 <span data-i18n="experience.roles[1].company">TP Plastic</span>

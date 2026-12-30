@@ -159,7 +159,7 @@ const layers = () => {
 const work = () => {
   const cards = en.work.projects
     .map(
-      (proj, i) => `<li class="work-card">
+      (proj, i) => `<li class="work-card${i === 0 ? ' work-card--wide' : ''}">
               <div class="browser">
                 <div class="browser-bar" aria-hidden="true">
                   <span class="browser-dot"></span><span class="browser-dot"></span><span class="browser-dot"></span>
@@ -316,7 +316,6 @@ const jsonLd = () =>
       '@type': 'CollegeOrUniversity',
       name: 'Ho Chi Minh City University of Foreign Languages – Information Technology (HUFLIT)',
     },
-    worksFor: { '@type': 'Organization', name: 'TP Plastic' },
   });
 
 /* ── Ghép trang ──────────────────────────────────────────── */
@@ -324,7 +323,7 @@ const jsonLd = () =>
 /* Mỗi ảnh dự án có hai cỡ để srcset chọn: 1440 cho desktop retina,
    720 cho điện thoại. Card rộng tối đa 534px trên desktop. */
 const ASSET = { portrait: await v('assets/img/portrait.jpg') };
-for (const slug of ['shipstar', 'tpplasticusa', 'obbgel', 'oceantrading']) {
+for (const { slug } of en.work.projects) {
   ASSET[slug] = await v(`assets/img/work-${slug}.webp`);
   ASSET[slug + '720'] = await v(`assets/img/work-${slug}-720.webp`);
 }

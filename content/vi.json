@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Nguyễn Thái Vinh — Digital Marketing Executive",
-    "description": "Marketer tự dựng website, tự làm technical SEO và tracking, rồi tự chạy quảng cáo. Hiện phụ trách 8 website và 11 kênh social tại TP Plastic."
+    "description": "Marketer tự dựng website, tự làm technical SEO và tracking, rồi tự chạy quảng cáo. Website, SEO, Meta Ads, Google Ads, GA4 và Tag Manager."
   },
   "nav": {
     "how": "Cách làm việc",
@@ -15,13 +15,13 @@
     "name": "NGUYỄN THÁI VINH",
     "role": "Digital Marketing Executive · Website & Growth",
     "statement": "Tôi dựng website, gắn tracking, rồi chạy quảng cáo đổ traffic vào chính website đó.",
-    "sub": "Kỹ sư phần mềm chuyển sang marketing. Hơn 2 năm phụ trách trọn phễu marketing số cho một nhà sản xuất nhựa B2B đang mở thị trường Mỹ — không agency, không đội dev.",
+    "sub": "Kỹ sư phần mềm chuyển sang marketing. Hơn 2 năm phụ trách trọn phễu marketing số cho một nhà sản xuất nhựa B2B đang mở thị trường Mỹ, sau đó làm các dự án performance marketing cho ba sản phẩm phần mềm.",
     "ctaPrimary": "Xem công việc",
     "ctaSecondary": "Tải CV (PDF)",
     "stats": [
       {
         "value": "8",
-        "label": "website đang phụ trách"
+        "label": "website đã phụ trách"
       },
       {
         "value": "11",
@@ -62,6 +62,8 @@
         "tools": [
           "Google Tag Manager",
           "GA4",
+          "Meta Pixel",
+          "Firebase",
           "Looker Studio",
           "Search Console",
           "Zoho",
@@ -76,7 +78,7 @@
         "desc": "Chạy quảng cáo và nội dung đổ traffic vào đúng trang mình đã dựng và đã gắn tracking.",
         "tools": [
           "Meta Ads",
-          "Google Ads (Search, Display)",
+          "Google Ads (Search, Display, App)",
           "A/B testing",
           "CTR / CPC / CPA / ROAS"
         ],
@@ -90,11 +92,56 @@
     "viewSite": "Xem site",
     "projects": [
       {
+        "slug": "toponelogic",
+        "domain": "toponelogic.com",
+        "url": "https://toponelogic.com/start",
+        "image": "assets/img/work-toponelogic.webp",
+        "meta": "11–12/2026 · Performance marketing",
+        "desc": "Nền tảng nghiên cứu cổ phiếu Mỹ và crypto bằng AI, có web và app điện thoại.",
+        "bullets": [
+          "Dựng và theo dõi chiến dịch Meta lấy đăng ký tại Canada, Singapore, Mỹ; phối hợp quản lý marketing về chiến lược và ngân sách.",
+          "Viết khung nội dung và dựng bản mẫu cho trang đích quảng cáo đầu tiên, kiểm trên điện thoại rồi cùng Dev xử lý lỗi hiển thị.",
+          "Chuẩn bị GTM, GA4, Meta Pixel để đo đăng ký, dùng thử, thanh toán; đối chiếu số quảng cáo với tài khoản thật.",
+          "Tự làm video và ảnh quảng cáo bằng công cụ AI, đủ khổ cho bảng tin, Reels và Tin."
+        ],
+        "alt": "Trang đích quảng cáo toponelogic.com — nghiên cứu cổ phiếu Mỹ bằng AI"
+      },
+      {
+        "slug": "wayjet",
+        "domain": "start.wayjet.ai",
+        "url": "https://start.wayjet.ai",
+        "image": "assets/img/work-wayjet.webp",
+        "meta": "11–12/2026 · Landing page & Ads",
+        "desc": "Cổng API gom hơn 200 model AI vào một tài khoản.",
+        "bullets": [
+          "Dựng bản mẫu trang đích qua 9 vòng sửa, đo trên 12 khổ màn hình. Đội Dev làm trang thật theo bản này.",
+          "Tách đo lường trang đích khỏi app trên GA4, hết cảnh một lượt truy cập bị đếm hai lần.",
+          "Rà cụm từ tìm kiếm Google Ads, đề xuất từ khóa và từ khóa loại trừ, đối chiếu với người dùng thật.",
+          "Dựng chiến dịch Meta và một nhóm quảng cáo Google Search."
+        ],
+        "alt": "Bản mẫu trang đích WayJet — một API key cho mọi model AI"
+      },
+      {
+        "slug": "waytalk",
+        "domain": "waytalkai.com",
+        "url": "https://waytalkai.com",
+        "image": "assets/img/work-waytalk.webp",
+        "meta": "11–12/2026 · Quảng cáo cài app",
+        "desc": "App luyện nói tiếng Anh cho người Việt, có trên App Store và Google Play.",
+        "bullets": [
+          "Nghiên cứu quảng cáo của 6 app đối thủ trên Thư viện quảng cáo Meta, từ đó lên phương án quảng cáo cho thị trường Việt Nam.",
+          "Dựng chiến dịch Meta cài app cho Android và iPhone.",
+          "Thiết lập Firebase cho cả hai hệ điều hành, đưa sự kiện trong app vào Google Ads, kiểm SDK Meta cùng Dev.",
+          "Test app trên Android và iPhone, gửi lỗi và đề xuất màn hình chọn gói cho Dev."
+        ],
+        "alt": "Trang chủ waytalkai.com — app luyện nói tiếng Anh cho người Việt"
+      },
+      {
         "slug": "shipstar",
         "domain": "shipstar.vn",
         "url": "https://shipstar.vn",
         "image": "assets/img/work-shipstar.webp",
-        "meta": "06–08/2026 · Nhóm 3 người · Product & Web",
+        "meta": "06–09/2026 · Nhóm 3 người · Product & Web",
         "desc": "Nền tảng 3PL fulfillment xuyên biên giới Việt Nam → Mỹ: nhập kho, pick & pack, nhãn vận chuyển đa hãng, hải quan, đối soát phí và cổng seller.",
         "bullets": [
           "Thiết kế UI/UX và dựng front-end cho seller portal, luồng tạo nhãn vận chuyển và màn hình quản lý kho.",
@@ -159,9 +206,11 @@
         "label": "Quảng cáo & Đo lường",
         "items": [
           "Meta Ads",
-          "Google Ads (Search, Display)",
+          "Google Ads (Search, Display, App)",
           "GA4",
           "Google Tag Manager",
+          "Meta Pixel",
+          "Firebase",
           "Looker Studio",
           "Search Console",
           "CTR / CPC / CPA / ROAS",
@@ -208,14 +257,14 @@
     "title": "Kinh nghiệm làm việc",
     "roles": [
       {
-        "period": "03/2024 – nay",
+        "period": "03/2024 – 10/2026",
         "title": "Digital Marketing Executive",
         "company": "TP Plastic",
         "type": "Toàn thời gian",
         "nested": false
       },
       {
-        "period": "06–08/2026",
+        "period": "06–09/2026",
         "title": "Product & Web (Shipstar)",
         "company": "TP Plastic",
         "type": "Dự án nội bộ, kiêm nhiệm",

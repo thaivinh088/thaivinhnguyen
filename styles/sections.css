@@ -348,6 +348,20 @@
 
 @media (min-width: 860px) { .work-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
 
+/* Thẻ đầu nằm ngang cả hàng để 7 dự án không lẻ ô cuối */
+@media (min-width: 860px) {
+  .work-card.work-card--wide {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr;
+    column-gap: 28px;
+    align-items: start;
+  }
+  .work-card--wide .browser { grid-row: 1 / span 3; }
+  .work-card--wide .work-head { padding-top: 6px; }
+}
+
 .work-card {
   display: flex;
   flex-direction: column;
